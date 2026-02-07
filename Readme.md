@@ -21,11 +21,3 @@ Lessons learned :
     BUT..
     This project does not prove the originality or truthfulness of a file.
     It just gives the idea that this file hash was saved previously
-
-
-
-
-
-Why this problem is hard
-
-Future directions (bullets only)
